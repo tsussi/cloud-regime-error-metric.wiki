@@ -1,6 +1,6 @@
 Welcome to the cloud-regime-error-metric wiki!
 ## Introduction
-This is a set of metrics based on RMS error which indicate the overall performance of a model to simulate the cloud radiative effects (CREs) of cloud regimes in annual mean climatology as well as in natural variations. The cloud regimes are defined as grid-boxes sharing similar daily mean cloud top pressures, optical depths and cloud covers from the ISCCP data. It is documented in [Williams and Webb 2009](http://link.springer.com/article/10.1007/s00382-008-0443-1) (for CFMIP1) and [Tsushima et al., 2013](http://link.springer.com/article/10.1007/s00382-012-1609-4) (for CMIP5).
+This is a set of metrics based on RMS error which indicate the overall performance of a model to simulate the cloud radiative effects (CREs) of cloud regimes in annual mean climatology. The cloud regimes are defined as grid-boxes sharing similar daily mean cloud top pressures, optical depths and cloud covers from the ISCCP data. It is documented in [Williams and Webb 2009](http://link.springer.com/article/10.1007/s00382-008-0443-1) (for CFMIP1) and [Tsushima et al., 2013](http://link.springer.com/article/10.1007/s00382-012-1609-4) (for CMIP5).
 
 Please refer following papers for this metric.
 
